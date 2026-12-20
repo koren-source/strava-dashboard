@@ -1,6 +1,13 @@
 [
   {
     "rides": 1,
+    "miles": 27.1,
+    "week": "2026-W50",
+    "label": "Dec 14-20",
+    "hours": 1.7
+  },
+  {
+    "rides": 1,
     "miles": 14.3,
     "week": "2026-W48",
     "label": "Nov 30 \u2013 Dec 6",
@@ -42,10 +49,10 @@
     "hours": 2.9
   },
   {
-    "rides": 2,
-    "miles": 100.0,
+    "rides": 1,
+    "miles": 78.7,
     "week": "2026-W39",
     "label": "Sep 28 \u2013 Oct 4",
-    "hours": 5.8
+    "hours": 4.5
   }
 ]

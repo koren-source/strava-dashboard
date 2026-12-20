@@ -1,5 +1,26 @@
 [
   {
+    "id": 21404364271,
+    "name": "Afternoon Ride",
+    "date": "2026-12-19",
+    "start_date_local": "2026-12-19T14:54:19Z",
+    "type": "Ride",
+    "dist_mi": 27.1,
+    "moving_mins": 101,
+    "elapsed_mins": 104,
+    "elev_ft": 1585,
+    "avg_speed_mph": 15.9,
+    "max_speed_mph": 33.9,
+    "avg_watts": 143.2,
+    "normalized_watts": 172,
+    "max_watts": 772,
+    "avg_hr": 139.1,
+    "max_hr": 166.0,
+    "suffer_score": 76.0,
+    "calories": null,
+    "strava_url": "https://www.strava.com/activities/21404364271"
+  },
+  {
     "id": 21183320374,
     "name": "Afternoon Ride",
     "date": "2026-11-30",
@@ -187,26 +208,5 @@
     "suffer_score": 180.0,
     "calories": null,
     "strava_url": "https://www.strava.com/activities/20437814872"
-  },
-  {
-    "id": 20413601077,
-    "name": "Afternoon Ride",
-    "date": "2026-10-01",
-    "start_date_local": "2026-10-01T16:14:34Z",
-    "type": "Ride",
-    "dist_mi": 21.3,
-    "moving_mins": 76,
-    "elapsed_mins": 86,
-    "elev_ft": 1473,
-    "avg_speed_mph": 16.8,
-    "max_speed_mph": 38.9,
-    "avg_watts": 146.4,
-    "normalized_watts": 170,
-    "max_watts": 692,
-    "avg_hr": 145.5,
-    "max_hr": 177.0,
-    "suffer_score": 80.0,
-    "calories": null,
-    "strava_url": "https://www.strava.com/activities/20413601077"
   }
 ]
