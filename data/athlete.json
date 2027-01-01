@@ -3,9 +3,9 @@
   "ftp": 237,
   "weight_kg": 77.1,
   "athlete_id": 107150754,
-  "ytd_miles": 1916.0,
-  "ytd_rides": 80,
-  "ytd_hours": 121.7,
+  "ytd_miles": 0.0,
+  "ytd_rides": 0,
+  "ytd_hours": 0.0,
   "vo2max": 48,
   "max_hr": 194,
   "resting_hr": 46,
@@ -16,5 +16,5 @@
     "Get faster on Zwift"
   ],
   "days_since_last_ride": 12,
-  "last_updated": "2026-12-31T19:20:20.442658+00:00"
+  "last_updated": "2027-01-01T01:45:30.067011+00:00"
 }
